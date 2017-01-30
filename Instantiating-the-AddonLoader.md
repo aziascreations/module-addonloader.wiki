@@ -1,23 +1,33 @@
-You can instanciate the AddonLoader in 4 different ways:
+## Code
 
+You can instanciate the AddonLoader in 4 different ways:
 ```java
-// These 3 constructors will call the AddonLoader(String[], String, boolean) one
-// with those values for the missing parameters:
-// * addonsFolder      => "./addons/"
-// * checkDependencies => false
 AddonLoader al = new AddonLoader(new String[] { "test" });
 
 AddonLoader al = new AddonLoader(new String[] { "test" }, "./addons/");
 
-AddonLoader al = new AddonLoader(new String[] { "test" }, true);
+AddonLoader al = new AddonLoader(new String[] { "test" }, false);
 
-// This constructor will be called by all the others.
-AddonLoader al = new AddonLoader(new String[] { "test" }, "./addons/", true);
+// This constructor will be called by all the others
+// with the indicated values for the missing parameters.
+AddonLoader al = new AddonLoader(new String[] { "test" }, "./addons/", false);
 ```
-The arguments for the constructor are [as follow] [in this order]:
-* **addonsIds** - Array that contains all the [addons' IDs] - See the [Addon's info file]() section.
-* **addonsFolder** - The addons folder's path.
-* **checkDependencies** - Check for addons dependencies [switch].
 
-**Example:** [ConstructorExample.java](src/example/java/com/azias/module/addons/examples/ConstructorExample.java)<br>
-**Note:** The constructors with the boolean aren't implemented yet, use the (String[], String) one.
+
+## Arguments usage
+### addonsIds - String[]
+Array that contains all the [addons' IDs] - See the [Addon's info file]() section.
+
+### addonsFolder - String
+The addons folder's path.
+
+### checkDependencies - boolean
+Check for addons dependencies [switch].
+
+
+## Examples
+[ConstructorExample.java](../../src/example/java/com/azias/module/addons/examples/ConstructorExample.java)
+
+
+## Notes
+The constructors with the boolean aren't implemented yet, use the (String[], String) one.
