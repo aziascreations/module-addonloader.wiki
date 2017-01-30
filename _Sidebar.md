@@ -1,5 +1,5 @@
 * [Home]()
-* [AddonLoader](#addonloader)
+* [[AddonLoader]]
    * [Instantiating](#addonloader-instantiating)
    * [Addon's info file]()
    * [Initializing](#addonloader-initializing)
