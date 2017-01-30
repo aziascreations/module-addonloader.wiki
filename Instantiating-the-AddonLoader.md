@@ -16,12 +16,16 @@ AddonLoader al = new AddonLoader(new String[] { "test" }, "./addons/", false);
 
 ## Arguments usage
 ### addonsIds - String[]
-Array that contains all the [addons' IDs] - See the [Addon's info file]() section.
+A String array that contains the addons' IDs.<br>
+See the ??? page for more info on this field.
 
 ### addonsFolder - String
-The addons folder's path.
+The addons folder's path.<br>
+env-vars might be supported later.
 
 ### checkDependencies - boolean
+**Not Implemented Yet**<br>
+Enables/Disables the verification of dependencies <br>
 Check for addons dependencies [switch].
 
 
