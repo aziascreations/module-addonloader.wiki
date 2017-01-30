@@ -1,14 +1,14 @@
 * [Home]()
 * [[AddonLoader]]
-   * [Instantiating](#addonloader-instantiating)
-   * [Addon's info file]()
-   * [Initializing](#addonloader-initializing)
-   * [Reflection Task](#addonloader-reflection)
-   * [Callback Task](#addonloader-callback)
-   * [Addon's Class]()
-   * [AddonEvent](#addonloader-event)
-   * [Executing]()
-* [MethodCaller](#methodcaller)
-   * [Instantiating](#methodcaller-instantiating)
-   * [Initializing](#methodcaller-initializing)
-   * [Executing]()
+   * [[Instantiating|Instantiating the AddonLoader]]
+   * [[Addon's info file]]
+   * [[Initializing|Initializing the AddonLoader]]
+   * [[Reflection Task]]
+   * [[Callback Task]]
+   * [[Addon's Class]]
+   * [[AddonEvent]]
+   * [[Executing]]
+* [[MethodCaller]]
+   * [[Instantiating|Instantiating the MethodCaller]]
+   * [[Initializing|Initializing the MethodCaller]]
+   * [[Executing]]
