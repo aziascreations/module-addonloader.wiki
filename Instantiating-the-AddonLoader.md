@@ -26,7 +26,7 @@ Check for addons dependencies [switch].
 
 
 ## Examples
-[ConstructorExample.java](../../src/example/java/com/azias/module/addons/examples/ConstructorExample.java)
+[ConstructorExample.java](../src/example/java/com/azias/module/addons/examples/ConstructorExample.java)
 
 
 ## Notes
