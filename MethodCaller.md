@@ -1,0 +1,1 @@
+Used to call methods using reflections without having to use the addons system.
