@@ -1,4 +1,4 @@
-* [Home]()
+* [[Home|]]
 * [[AddonLoader]]
    * [[Instantiating|Instantiating the AddonLoader]]
    * [[Addon's info file]]
