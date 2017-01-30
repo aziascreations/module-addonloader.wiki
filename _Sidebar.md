@@ -7,7 +7,7 @@
    * [Callback Task]()
    * [Addon's Class]()
    * [AddonEvent]()
-   * [Executing]()<br><br>
+   * [Executing]()<br>
 * [MethodCaller](#methodcaller)
    * [Instantiating]()
    * [Initializing]()
